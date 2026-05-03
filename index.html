@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orange Republic | Luxury Interior Design in India</title>
+  <meta name="description" content="Orange Republic delivers bespoke luxury interior design solutions across India — combining refined aesthetics with enduring craftsmanship for discerning homes and spaces." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header id="navbar" class="navbar">
+    <div class="nav-logo">
+      <a href="#hero">
+        <img src="assets/logo/logo.png" alt="Orange Republic Logo" id="nav-logo-img" />
+      </a>
+    </div>
+    <nav class="nav-links" id="nav-links">
+      <a href="#about" class="nav-link">Our Story</a>
+      <a href="#services" class="nav-link nav-link--dropdown">Services <span class="nav-arrow">▾</span></a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#process" class="nav-link">Process</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta" id="nav-cta">Begin Your Project →</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" class="mobile-link">Our Story</a>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#process" class="mobile-link">Process</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#contact" class="mobile-cta">Begin Your Project →</a>
+  </div>
+
+  <!-- ===== HERO / LANDING ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-geo-lines">
+      <svg class="geo-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="200" x2="600" y2="900" stroke="rgba(193,123,58,0.25)" stroke-width="1"/>
+        <line x1="200" y1="0" x2="1100" y2="900" stroke="rgba(193,123,58,0.18)" stroke-width="1"/>
+        <line x1="900" y1="0" x2="1440" y2="500" stroke="rgba(193,123,58,0.2)" stroke-width="1"/>
+        <line x1="1200" y1="0" x2="400" y2="900" stroke="rgba(193,123,58,0.12)" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- Video Background -->
+    <div class="hero-video-wrapper">
+      <video
+        id="hero-video"
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        webkit-playsinline
+        x5-playsinline
+        preload="metadata"
+        disablePictureInPicture
+        controlsList="nodownload nofullscreen"
+      >
+        <source src="./assets/video/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-video-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="eyebrow-line"></span> MASTER DESIGNERS · INDIA <span class="eyebrow-line"></span></p>
+      <h1 class="hero-title">Luxury Interior Design<br />Crafted for India's<br />Finest Homes</h1>
+      <p class="hero-sub">Bespoke interiors defined by elegance, precision, and an enduring sense of place — tailored for discerning Indian homes and spaces.</p>
+      <p class="hero-badges">End-to-End Execution &nbsp;•&nbsp; Bespoke Design &nbsp;•&nbsp; On-Time Delivery</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn--primary" id="hero-cta-primary">BEGIN YOUR PROJECT</a>
+        <a href="#projects" class="btn btn--outline" id="hero-cta-secondary">VIEW PROJECTS</a>
+      </div>
+    </div>
+    <div class="hero-scroll">SCROLL</div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="section-inner about-inner">
+      <h2 class="about-title">Orange Republic</h2>
+      <p class="about-p">Orange Republic delivers bespoke interior spaces defined by beauty, precision, and refined aesthetics. Every project is a reflection of our client's personality — elevated through thoughtful design.</p>
+      <p class="about-p">We specialise in high-end residential and commercial interiors across India, combining structured planning with meticulous execution to ensure spaces that stand the test of time.</p>
+      <p class="about-quote"><em>Great interiors are not simply decorated.<br />They are carefully engineered.</em></p>
+      <div class="about-divider"></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="section-inner services-inner">
+      <div class="services-header">
+        <h2 class="services-title">Spaces Crafted by Hand</h2>
+        <a href="#contact" class="services-viewall">VIEW ALL SERVICES →</a>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <img src="assets/images/living-room.png" alt="Living Room Design" loading="lazy" />
+          <div class="service-card-label">Living Room Design</div>
+        </div>
+        <div class="service-card">
+          <img src="assets/images/bedroom.png" alt="Bedroom Design" loading="lazy" />
+          <div class="service-card-label">Bedroom Design</div>
+        </div>
+        <div class="service-card">
+          <img src="assets/images/kitchen.png" alt="Modular Kitchen" loading="lazy" />
+          <div class="service-card-label">Modular Kitchens</div>
+        </div>
+        <div class="service-card">
+          <img src="assets/images/bathroom.png" alt="Bathroom Design" loading="lazy" />
+          <div class="service-card-label">Luxury Bathrooms</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS / GALLERY ===== -->
+  <section class="projects" id="projects">
+    <div class="section-inner">
+      <div class="projects-header">
+        <p class="section-eyebrow">OUR PORTFOLIO</p>
+        <h2 class="projects-title">Every Space Tells a Story</h2>
+        <p class="projects-sub">From intimate family homes to sprawling villas — each project is a unique expression of luxury tailored for the Indian sensibility.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-item project-item--large">
+          <img src="assets/images/dining.png" alt="Dining Room Project" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Residential</span>
+            <h3 class="project-name">The Arora Residence</h3>
+            <p class="project-loc">New Delhi</p>
+          </div>
+        </div>
+        <div class="project-item">
+          <img src="assets/images/office.png" alt="Office Project" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Commercial</span>
+            <h3 class="project-name">Executive Studiospace</h3>
+            <p class="project-loc">Gurugram</p>
+          </div>
+        </div>
+        <div class="project-item">
+          <img src="assets/images/bedroom.png" alt="Bedroom Project" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Residential</span>
+            <h3 class="project-name">Serenity Suite</h3>
+            <p class="project-loc">Mumbai</p>
+          </div>
+        </div>
+        <div class="project-item">
+          <img src="assets/images/living-room.png" alt="Living Room Project" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Residential</span>
+            <h3 class="project-name">The Kapoor Villa</h3>
+            <p class="project-loc">Noida</p>
+          </div>
+        </div>
+        <div class="project-item">
+          <img src="assets/images/kitchen.png" alt="Kitchen Project" loading="lazy" />
+          <div class="project-overlay">
+            <span class="project-tag">Residential</span>
+            <h3 class="project-name">Culinary Atelier</h3>
+            <p class="project-loc">Bengaluru</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="process" id="process">
+    <div class="section-inner">
+      <p class="section-eyebrow gold-eyebrow">OUR APPROACH</p>
+      <h2 class="process-title">Engineered for Excellence</h2>
+      <p class="process-sub">A structured methodology that ensures every project is delivered on time, on budget — and beyond expectation.</p>
+      <div class="process-timeline">
+        <div class="process-step process-step--left">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3 class="step-title">Discovery & Consultation</h3>
+            <p class="step-desc">We begin with an in-depth understanding of your lifestyle, preferences, and space. A detailed brief is created before any design work begins.</p>
+          </div>
+          <div class="step-dot"></div>
+        </div>
+        <div class="process-step process-step--right">
+          <div class="step-dot"></div>
+          <div class="step-content">
+            <h3 class="step-title">Concept Design</h3>
+            <p class="step-desc">Our designers craft mood boards, 3D renders, and material palettes specific to your space — refining until you are completely satisfied.</p>
+          </div>
+          <div class="step-number">02</div>
+        </div>
+        <div class="process-step process-step--left">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3 class="step-title">Material & Vendor Selection</h3>
+            <p class="step-desc">We source the finest materials, furniture, and fixtures — from Italian marble to bespoke woodwork — ensuring quality at every touchpoint.</p>
+          </div>
+          <div class="step-dot"></div>
+        </div>
+        <div class="process-step process-step--right">
+          <div class="step-dot"></div>
+          <div class="step-content">
+            <h3 class="step-title">Controlled Execution</h3>
+            <p class="step-desc">Our project managers supervise every stage of installation. Each element is quality-checked before and after placement.</p>
+          </div>
+          <div class="step-number">04</div>
+        </div>
+        <div class="process-step process-step--left">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3 class="step-title">Final Walkthrough & Handover</h3>
+            <p class="step-desc">A thorough final inspection is conducted before handover. We ensure every edge, joint, and surface meets our exacting standards.</p>
+          </div>
+          <div class="step-dot"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-inner">
+      <p class="section-eyebrow gold-eyebrow">WHAT CLIENTS SAY</p>
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonial-slide active">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">Orange Republic transformed our 4BHK into a space we are truly proud of. The attention to detail and professionalism throughout was remarkable. Every corner reflects exactly what we envisioned.</p>
+          <div class="testimonial-author">
+            <p class="author-name">Priya & Rajeev Sharma</p>
+            <p class="author-info">Residential Client · New Delhi</p>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">From concept to completion, the Orange Republic team delivered a world-class office space that truly represents our brand. Our clients are consistently impressed when they walk in.</p>
+          <div class="testimonial-author">
+            <p class="author-name">Ankit Gupta</p>
+            <p class="author-info">Commercial Client · Gurugram</p>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">The modular kitchen and master bedroom Orange Republic designed for us exceeded all our expectations. Flawless execution, premium materials, and delivered on time. Highly recommended.</p>
+          <div class="testimonial-author">
+            <p class="author-name">Sunita & Vikram Malhotra</p>
+            <p class="author-info">Residential Client · Noida</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button class="testimonial-btn" id="prev-btn" aria-label="Previous">&#8592;</button>
+        <div class="testimonial-dots" id="testimonial-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <button class="testimonial-btn" id="next-btn" aria-label="Next">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-section" id="cta">
+    <div class="cta-geo">
+      <svg class="geo-svg" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="100" x2="500" y2="600" stroke="rgba(193,123,58,0.2)" stroke-width="1"/>
+        <line x1="300" y1="0" x2="1000" y2="600" stroke="rgba(193,123,58,0.15)" stroke-width="1"/>
+        <line x1="800" y1="0" x2="1440" y2="400" stroke="rgba(193,123,58,0.18)" stroke-width="1"/>
+      </svg>
+    </div>
+    <div class="section-inner cta-inner">
+      <p class="section-eyebrow gold-eyebrow">LIMITED PROJECT AVAILABILITY</p>
+      <h2 class="cta-title">Planning a Luxury Interior?</h2>
+      <p class="cta-p">We take on a select number of projects each quarter to maintain the highest standards of quality and personalised service.</p>
+      <p class="cta-p">Book your private design consultation to discuss your vision in detail.</p>
+      <a href="#contact" class="btn btn--primary cta-btn">SCHEDULE CONSULTATION</a>
+      <p class="cta-phone">Or call <a href="tel:+919576935551" class="cta-phone-link">+91 9576935551</a> &nbsp;•&nbsp; We respond within 24 hours</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="section-inner contact-inner">
+      <div class="contact-left">
+        <p class="section-eyebrow gold-eyebrow">GET IN TOUCH</p>
+        <h2 class="contact-title">Begin Your Project</h2>
+        <p class="contact-desc">Share your vision with us. Our design consultants will reach out within 24 hours to schedule a complimentary discovery call.</p>
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <p class="info-label">Registered Office</p>
+              <p class="info-val">C 135 Vishwas Park, Uttam Nagar<br />New Delhi, India</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <p class="info-label">Phone</p>
+              <p class="info-val"><a href="tel:+919576935551">+91 9576935551</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <p class="info-label">Email</p>
+              <p class="info-val"><a href="mailto:Jagdeesh.arora@orangerepublic.in">Jagdeesh.arora@orangerepublic.in</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <p class="info-label">Business Hours</p>
+              <p class="info-val">Mon – Sat &nbsp; 10am – 7pm IST</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="fname" placeholder="Arjun" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Mehta" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="arjun@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="project-type">Project Type</label>
+            <select id="project-type" name="project-type">
+              <option value="">Select project type</option>
+              <option>Residential — Full Home</option>
+              <option>Residential — Specific Rooms</option>
+              <option>Commercial — Office</option>
+              <option>Commercial — Retail</option>
+              <option>Renovation & Upgrade</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Vision</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe your project, timeline, and any specific ideas..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary form-submit" id="form-submit">SEND ENQUIRY →</button>
+          <p class="form-note">We respond to all enquiries within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo/logo.png" alt="Orange Republic" class="footer-logo" />
+        <p class="footer-tagline">The Art of Space</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">NAVIGATION</p>
+        <a href="#about" class="footer-link">Our Story</a>
+        <a href="#services" class="footer-link">Services</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#process" class="footer-link">Process</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">SERVICES</p>
+        <a href="#services" class="footer-link">Living Room Design</a>
+        <a href="#services" class="footer-link">Bedroom Interiors</a>
+        <a href="#services" class="footer-link">Modular Kitchens</a>
+        <a href="#services" class="footer-link">Luxury Bathrooms</a>
+        <a href="#services" class="footer-link">Commercial Spaces</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">AREAS SERVED</p>
+        <span class="footer-link muted">New Delhi</span>
+        <span class="footer-link muted">Noida</span>
+        <span class="footer-link muted">Gurugram</span>
+        <span class="footer-link muted">Mumbai</span>
+        <span class="footer-link muted">Bengaluru</span>
+        <span class="footer-link muted">Pan India</span>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">CONTACT</p>
+        <a href="tel:+919576935551" class="footer-link">+91 9576935551</a>
+        <a href="mailto:Jagdeesh.arora@orangerepublic.in" class="footer-link">Jagdeesh.arora@orangerepublic.in</a>
+        <span class="footer-link muted">C 135 Vishwas Park, Uttam Nagar<br />New Delhi, India</span>
+        <span class="footer-link muted">Mon–Sat &nbsp; 10am–7pm IST</span>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">FOLLOW</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.853 0 1.267.641 1.267 1.408 0 .858-.546 2.141-.828 3.33-.236.995.499 1.806 1.476 1.806 1.771 0 3.135-1.867 3.135-4.563 0-2.386-1.715-4.054-4.162-4.054-2.833 0-4.494 2.124-4.494 4.32 0 .855.328 1.771.739 2.271.081.098.092.185.068.286-.076.31-.244.995-.277 1.134-.044.183-.146.222-.336.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.01M12 10v7M12 13c0-1.657 1.343-3 3-3s3 1.343 3 3v4"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Orange Republic. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
